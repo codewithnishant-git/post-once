@@ -1,0 +1,14 @@
+{
+  "name": "post-once",
+  "owner": {
+    "name": "Code With Nishant"
+  },
+  "plugins": [
+    {
+      "name": "post-once",
+      "source": "./",
+      "description": "Make your automations post, email or message each thing exactly once, even with retries, parallel runs and crashes."
+    }
+  ],
+  "description": "post-once: make automations send each thing exactly once."
+}

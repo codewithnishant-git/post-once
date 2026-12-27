@@ -1,0 +1,15 @@
+{
+  "name": "post-once",
+  "version": "0.1.0",
+  "description": "Make your automations post, email or message each thing exactly once, even with retries, parallel runs and crashes.",
+  "license": "MIT",
+  "keywords": [
+    "automation",
+    "idempotency",
+    "social-media",
+    "email"
+  ],
+  "author": {
+    "name": "Code With Nishant"
+  }
+}

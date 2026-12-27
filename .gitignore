@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
+*.db.frozen
+outbox.txt
+*.egg-info/
+build/
+dist/
+.claude/settings.local.json
